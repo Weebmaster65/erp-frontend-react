@@ -1,5 +1,5 @@
 import { BrowserRouter,Navigate, Outlet,Route,Routes } from "react-router";
-import { AppLayout } from "@/layouts/AppLayput";
+import { AppLayout } from "@/layouts/AppLayout";
 import { AuthLayout } from "@/layouts/AuthLayout";
 import { LoginPage } from "@/pages/auth/LoginPage";
 import { UsersPage } from "@/pages/users/UsersPage";
